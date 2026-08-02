@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — عاداتي</title>
+<style>
+  :root {
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #f5f5f7;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #1d1d1f;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header.page-head {
+    margin-bottom: 40px;
+  }
+  .app-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #6e6e73;
+    margin: 0 0 12px;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+    color: #1d1d1f;
+  }
+  .updated {
+    font-size: 14px;
+    color: #86868b;
+    margin: 0;
+  }
+  h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 40px 0 12px;
+    color: #1d1d1f;
+    border-top: 1px solid #d2d2d7;
+    padding-top: 28px;
+  }
+  section:first-of-type h2 {
+    border-top: none;
+    padding-top: 0;
+  }
+  p {
+    font-size: 16px;
+    margin: 0 0 14px;
+    color: #333336;
+  }
+  ul {
+    margin: 0 0 14px;
+    padding-inline-start: 22px;
+  }
+  li {
+    font-size: 16px;
+    margin: 0 0 8px;
+    color: #333336;
+  }
+  strong {
+    color: #1d1d1f;
+    font-weight: 600;
+  }
+  a {
+    color: #0066cc;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid #d2d2d7;
+    font-size: 13px;
+    color: #86868b;
+  }
+  footer a {
+    color: #86868b;
+  }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #000; }
+    body { color: #f5f5f7; }
+    .app-name { color: #98989d; }
+    h1 { color: #f5f5f7; }
+    .updated { color: #98989d; }
+    h2 { color: #f5f5f7; border-top-color: #38383a; }
+    p, li { color: #d1d1d6; }
+    strong { color: #f5f5f7; }
+    a { color: #409cff; }
+    footer { border-top-color: #38383a; color: #6e6e73; }
+    footer a { color: #6e6e73; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="app-name">عاداتي</p>
+      <h1>سياسة الخصوصية</h1>
+      <p class="updated">آخر تحديث: 2 أغسطس 2026</p>
+    </header>
+
+    <section>
+      <h2>1. مقدمة</h2>
+      <p>
+        نحرص في تطبيق «عاداتي» على خصوصيتك. توضّح هذه السياسة ما هي البيانات التي يتم جمعها، وكيف تُستخدم وتُخزَّن، وما هي خياراتك بشأنها.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. البيانات التي نجمعها</h2>
+      <ul>
+        <li><strong>بيانات العادات:</strong> أسماء العادات التي تنشئها، وسجلات إنجازها اليومية، والتحليلات المرتبطة بها.</li>
+        <li><strong>معلومات الحساب (اختياري):</strong> في حال اخترت «تسجيل الدخول عبر Apple»، قد نتلقى الاسم المرتبط بمعرّف Apple الخاص بك بحسب الإعدادات التي تسمح بها. أما استخدام التطبيق «بدون حساب» فلا يتطلب أي معلومات شخصية.</li>
+        <li><strong>بيانات تحليلية مجهولة المصدر:</strong> نستخدم خدمة Aptabase لتحليلات مجهولة تمامًا، مثل: فتح التطبيق، طريقة تسجيل الدخول المستخدمة، الحزمة التعريفية التي تم اختيارها عند الإعداد الأول، وبدء الاشتراك (اسم الخطة فقط دون أي تفاصيل دفع).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. كيف يتم تخزين بياناتك</h2>
+      <p>
+        تُخزَّن بيانات عاداتك محليًا على جهازك باستخدام إطار SwiftData، وتتم مزامنتها عبر أجهزتك الخاصة فقط من خلال حساب iCloud (عبر CloudKit) الذي يملكه أنت. نحن كمطوّرين للتطبيق لا نمتلك خادمًا خاصًا، ولا نستطيع الوصول إلى بياناتك أو الاطّلاع عليها بأي شكل من الأشكال؛ فهي محفوظة حصريًا على جهازك وفي حساب iCloud الخاص بك.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. التحليلات</h2>
+      <p>
+        نستخدم Aptabase، وهي خدمة تحليلات تُركّز على الخصوصية، لجمع إحصاءات استخدام مجهولة المصدر تساعدنا على تحسين التطبيق. لا تتضمن هذه البيانات أي معلومات تعريف شخصية، ولا تُستخدم لتتبّعك عبر تطبيقات أخرى، ولا لأغراض إعلانية.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. عدم وجود إعلانات أو مشاركة بيانات</h2>
+      <p>
+        لا يحتوي «عاداتي» على إعلانات، ولا نبيع بياناتك أو نشاركها مع أي أطراف ثالثة لأغراض تسويقية. لا يتضمن التطبيق ميزات اجتماعية أو محتوى ينشئه المستخدم يُشارَك مع مستخدمين آخرين.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. حقوقك بشأن بياناتك</h2>
+      <p>
+        يمكنك حذف جميع بياناتك داخل التطبيق في أي وقت من خلال إعدادات التطبيق نفسه. كما يمكنك حذف التطبيق من جهازك لإزالة البيانات المخزَّنة محليًا. أما البيانات المتزامنة عبر iCloud، فيمكنك إدارتها أو حذفها من خلال إعدادات معرّف Apple وحساب iCloud الخاص بك على جهازك.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. خصوصية الأطفال</h2>
+      <p>
+        لا يستهدف التطبيق الأطفال دون سن 13 عامًا، ولا نجمع عن علم أي بيانات شخصية من أطفال دون هذا السن.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. التغييرات على هذه السياسة</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تعديلات على هذه الصفحة مع تحديث تاريخ «آخر تحديث» أعلاه.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. تواصل معنا</h2>
+      <p>
+        لأي استفسار بخصوص هذه السياسة أو بياناتك، يمكنك التواصل معنا عبر البريد الإلكتروني:
+        <a href="mailto:admin@hayyek.com">admin@hayyek.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p><a href="index.html">عودة إلى الصفحة الرئيسية</a> · <a href="terms.html">الشروط والأحكام</a></p>
+    </footer>
+  </div>
+</body>
+</html>
